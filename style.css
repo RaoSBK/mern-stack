@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+    color: red;
+    background: #b98f8f;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    text-align: center;
+}
+
+h2{
+    color: #777;
+}
+
+div{
+    color: red;
+    height: 200px;
+    width: 500px;
+    align-items: center;
+}
